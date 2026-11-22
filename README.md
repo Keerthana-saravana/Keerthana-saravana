@@ -1,13 +1,12 @@
 
 <!-- ================= PROFILE HEADER ================= -->
 
-<h1 align="center">Keerthana Saravanan</h1>
-
-<h3 align="center">AI & DATA SCIENCE STUDENT | AI DEVELOPER | SOFTWARE ENGINEER</h3>
-
 <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=42&duration=1&pause=999999&color=38BDF8&center=true&vCenter=true&width=650&height=65&lines=Keerthana+Saravanan" alt="Keerthana Saravanan"/>
 </h1>
+
+<h3 align="center">AI & DATA SCIENCE STUDENT | AI DEVELOPER | SOFTWARE ENGINEER</h3>
+
 
 <p align="center">
   <a href="https://github.com/keerthana-saravana">
