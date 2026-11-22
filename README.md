@@ -1,13 +1,13 @@
- 
+
 <!-- ================= PROFILE HEADER ================= -->
 
 <h1 align="center">Keerthana Saravanan</h1>
 
 <h3 align="center">AI & DATA SCIENCE STUDENT | AI DEVELOPER | SOFTWARE ENGINEER</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=45&lines=Building+Intelligent+Applications;Exploring+Generative+%26+Agentic+AI;Turning+Data+Into+Intelligence;Engineering+Solutions+That+Matter" alt="Animated roles"/>
-</p>
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=42&duration=1&pause=999999&color=38BDF8&center=true&vCenter=true&width=650&height=65&lines=Keerthana+Saravanan" alt="Keerthana Saravanan"/>
+</h1>
 
 <p align="center">
   <a href="https://github.com/keerthana-saravana">
@@ -23,24 +23,28 @@
 <!-- ================= HERO VISUAL ================= -->
 
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1100&h=380&fit=crop&auto=format" width="88%" alt="Artificial Intelligence and digital technology"/>
+  <img
+    src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=1400&fit=crop&auto=format"
+    width="100%"
+    alt="Professional workspace representing continuous learning and knowledge"
+  />
 </p>
 
 ---
 
 ## About Me
 
-Hello! I'm **Keerthana**, an Artificial Intelligence and Data Science undergraduate at **KGiSL Institute of Technology, Coimbatore**.
+I'm **Keerthana Saravanan**, an Artificial Intelligence and Data Science undergraduate at **KGiSL Institute of Technology, Coimbatore**, with a strong interest in developing practical, intelligent software solutions.
 
-I am passionate about building intelligent systems that combine AI, data science, and software engineering to solve real-world problems.
+My work brings together **Artificial Intelligence, Data Science, and Software Engineering**. Through internships and hands-on projects, I have gained experience exploring AI-driven applications, data processing, backend development, and full-stack workflows.
 
-I enjoy experimenting with emerging technologies, developing practical applications, and transforming innovative ideas into working products.
+I believe that meaningful innovation comes from staying curious, learning continuously, and applying knowledge to real-world challenges. I enjoy understanding how technologies work, experimenting with new ideas, and turning what I learn into useful products.
 
-- 🎓 B.Tech – Artificial Intelligence and Data Science
-- 🤖 Exploring Generative AI, Agentic AI and Machine Learning
-- 🧠 Interested in LLMs, NLP and Computer Vision
-- 💻 Building AI-powered and full-stack applications
-- 🚀 Learning, experimenting and creating every day
+- 🎓 **Education:** B.Tech in Artificial Intelligence and Data Science
+- 🤖 **Focus Areas:** Generative AI, Agentic AI, Machine Learning, and LLM applications
+- 🧠 **Technical Interests:** NLP, Computer Vision, and data-driven solutions
+- 💻 **Development:** AI-powered applications, APIs, and full-stack systems
+- 🌱 **Mindset:** Continuous learning, practical experimentation, and purposeful engineering
 
 ---
 
@@ -109,7 +113,7 @@ I enjoy experimenting with emerging technologies, developing practical applicati
   <i>Building practical experience through internships, real-world projects and continuous learning.</i>
 </p>
 
-<table width="100%">
+<table align="center" width="85%">
 <tr>
 <td width="100%" valign="top">
 
@@ -291,18 +295,21 @@ An AI-enabled business dashboard concept designed to help small businesses monit
   <br/>
   <sub>Intelligent Systems & ML</sub>
 </td>
+
 <td align="center" width="25%">
   <h3>🧠</h3>
   <strong>Generative AI</strong>
   <br/>
   <sub>LLMs & Agentic AI</sub>
 </td>
+
 <td align="center" width="25%">
   <h3>📊</h3>
   <strong>Data Science</strong>
   <br/>
   <sub>Analytics & Insights</sub>
 </td>
+
 <td align="center" width="25%">
   <h3>💻</h3>
   <strong>Engineering</strong>
