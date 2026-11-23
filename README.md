@@ -115,49 +115,37 @@ I enjoy experimenting with emerging technologies, developing practical applicati
   <i>Building practical experience through internships, real-world projects and continuous learning.</i>
 </p>
 
-<table width="100%">
+<table align="center" width="80%">
 <tr>
 <td align="center" valign="middle">
 
 <h3 align="center">🤖 Generative AI Intern</h3>
 
-<p align="center">
-  <strong>Connected Value Health Solutions</strong>
-</p>
+<strong>Connected Value Health Solutions</strong>
 
 <p align="center">
   <img src="https://img.shields.io/badge/May_2026-June_2026-2563EB?style=flat-square"/>
   <img src="https://img.shields.io/badge/Healthcare_AI-7C3AED?style=flat-square"/>
 </p>
 
-<p align="center">
-  <strong>Project: HS Assist AI</strong>
-</p>
+<strong>Project: HS Assist AI</strong>
 
 <p align="center">
   An AI-powered healthcare data quality and intelligence solution.
 </p>
 
-<p align="center">
-  <strong>Key Contributions</strong>
-</p>
+<h4 align="center">Key Contributions</h4>
 
 <p align="center">• Explored LLM integration and Retrieval-Augmented Generation (RAG).</p>
 <p align="center">• Contributed to healthcare data validation and quality analysis.</p>
 <p align="center">• Worked on identifying problematic records and generating insights.</p>
 <p align="center">• Explored visual analytics and automated reporting workflows.</p>
 
-<p align="center">
-  <strong>Technology Stack</strong>
-</p>
+<h4 align="center">Technology Stack</h4>
 
 <p align="center">
-  <code>Python</code>
-  <code>Agentic AI</code>
-  <code>LLMs</code>
-  <code>RAG</code>
-  <code>React</code>
-  <code>Supabase</code>
+  <code>Python</code> <code>Agentic AI</code> <code>LLMs</code>
+  <code>RAG</code> <code>React</code> <code>Supabase</code>
 </p>
 
 </td>
@@ -168,42 +156,31 @@ I enjoy experimenting with emerging technologies, developing practical applicati
 
 <h3 align="center">💻 AI & Data Science Intern</h3>
 
-<p align="center">
-  <strong>Rinex Technology</strong>
-</p>
+<strong>Rinex Technology</strong>
 
 <p align="center">
   <img src="https://img.shields.io/badge/January_2026-March_2026-0891B2?style=flat-square"/>
   <img src="https://img.shields.io/badge/Data_Analytics-0E7490?style=flat-square"/>
 </p>
 
-<p align="center">
-  <strong>Project: InsightFlow AI</strong>
-</p>
+<strong>Project: InsightFlow AI</strong>
 
 <p align="center">
   A business data analytics platform focused on data processing and analytical workflows.
 </p>
 
-<p align="center">
-  <strong>Key Contributions</strong>
-</p>
+<h4 align="center">Key Contributions</h4>
 
 <p align="center">• Explored backend application development.</p>
 <p align="center">• Worked with API integration and database connectivity.</p>
 <p align="center">• Contributed to data processing workflows.</p>
 <p align="center">• Gained practical exposure to full-stack application development.</p>
 
-<p align="center">
-  <strong>Technology Stack</strong>
-</p>
+<h4 align="center">Technology Stack</h4>
 
 <p align="center">
-  <code>Python</code>
-  <code>Node.js</code>
-  <code>Express.js</code>
-  <code>PostgreSQL</code>
-  <code>React</code>
+  <code>Python</code> <code>Node.js</code> <code>Express.js</code>
+  <code>PostgreSQL</code> <code>React</code>
 </p>
 
 </td>
