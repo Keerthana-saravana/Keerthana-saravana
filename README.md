@@ -109,7 +109,7 @@ I enjoy experimenting with emerging technologies, developing practical applicati
 
 <!-- ================= PROFESSIONAL EXPERIENCE ================= -->
 
-## Professional Experience
+<h2 align="center">Professional Experience</h2>
 
 <p align="center">
   <i>Building practical experience through internships, real-world projects and continuous learning.</i>
@@ -117,59 +117,94 @@ I enjoy experimenting with emerging technologies, developing practical applicati
 
 <table width="100%">
 <tr>
-<td width="100%" valign="top">
+<td align="center" valign="middle">
 
-<h3>🤖 Generative AI Intern</h3>
+<h3 align="center">🤖 Generative AI Intern</h3>
 
-<strong>Connected Value Health Solutions</strong>
+<p align="center">
+  <strong>Connected Value Health Solutions</strong>
+</p>
 
-<img src="https://img.shields.io/badge/May_2026-June_2026-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Healthcare_AI-7C3AED?style=flat-square"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/May_2026-June_2026-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Healthcare_AI-7C3AED?style=flat-square"/>
+</p>
 
-<br/>
+<p align="center">
+  <strong>Project: HS Assist AI</strong>
+</p>
 
-**Project: HS Assist AI**
+<p align="center">
+  An AI-powered healthcare data quality and intelligence solution.
+</p>
 
-An AI-powered healthcare data quality and intelligence solution.
+<p align="center">
+  <strong>Key Contributions</strong>
+</p>
 
-**Key Contributions**
-- Explored LLM integration and Retrieval-Augmented Generation (RAG).
-- Contributed to healthcare data validation and quality analysis.
-- Worked on identifying problematic records and generating insights.
-- Explored visual analytics and automated reporting workflows.
+<p align="center">• Explored LLM integration and Retrieval-Augmented Generation (RAG).</p>
+<p align="center">• Contributed to healthcare data validation and quality analysis.</p>
+<p align="center">• Worked on identifying problematic records and generating insights.</p>
+<p align="center">• Explored visual analytics and automated reporting workflows.</p>
 
-**Technology Stack**
+<p align="center">
+  <strong>Technology Stack</strong>
+</p>
 
-`Python` `Agentic AI` `LLMs` `RAG` `React` `Supabase`
+<p align="center">
+  <code>Python</code>
+  <code>Agentic AI</code>
+  <code>LLMs</code>
+  <code>RAG</code>
+  <code>React</code>
+  <code>Supabase</code>
+</p>
 
 </td>
 </tr>
 
 <tr>
-<td width="100%" valign="top">
+<td align="center" valign="middle">
 
-<h3>💻 AI & Data Science Intern</h3>
+<h3 align="center">💻 AI & Data Science Intern</h3>
 
-<strong>Rinex Technology</strong>
+<p align="center">
+  <strong>Rinex Technology</strong>
+</p>
 
-<img src="https://img.shields.io/badge/January_2026-March_2026-0891B2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Data_Analytics-0E7490?style=flat-square"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/January_2026-March_2026-0891B2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Data_Analytics-0E7490?style=flat-square"/>
+</p>
 
-<br/>
+<p align="center">
+  <strong>Project: InsightFlow AI</strong>
+</p>
 
-**Project: InsightFlow AI**
+<p align="center">
+  A business data analytics platform focused on data processing and analytical workflows.
+</p>
 
-A business data analytics platform focused on data processing and analytical workflows.
+<p align="center">
+  <strong>Key Contributions</strong>
+</p>
 
-**Key Contributions**
-- Explored backend application development.
-- Worked with API integration and database connectivity.
-- Contributed to data processing workflows.
-- Gained practical exposure to full-stack application development.
+<p align="center">• Explored backend application development.</p>
+<p align="center">• Worked with API integration and database connectivity.</p>
+<p align="center">• Contributed to data processing workflows.</p>
+<p align="center">• Gained practical exposure to full-stack application development.</p>
 
-**Technology Stack**
+<p align="center">
+  <strong>Technology Stack</strong>
+</p>
 
-`Python` `Node.js` `Express.js` `PostgreSQL` `React`
+<p align="center">
+  <code>Python</code>
+  <code>Node.js</code>
+  <code>Express.js</code>
+  <code>PostgreSQL</code>
+  <code>React</code>
+</p>
 
 </td>
 </tr>
