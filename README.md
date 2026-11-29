@@ -4,7 +4,7 @@
 <p align="center">
   <img
     src="https://gradient-svg-generator.vercel.app/api/svg?text=Keerthana%20Saravanan&gradientType=shimmerText&color0=38BDF8&color1=A78BFA&height=85"
-    alt="Keerthana Saravanan - Gradient Name"
+    alt="Keerthana Saravanan"
     width="75%"
   />
 </p>
@@ -36,17 +36,13 @@
 
 ## About Me
 
-Hello! I'm **Keerthana**, an Artificial Intelligence and Data Science undergraduate at **KGiSL Institute of Technology, Coimbatore**.
+I'm **Keerthana Saravanan**, an aspiring AI Engineer and Artificial Intelligence & Data Science undergraduate at KGiSL Institute of Technology.
 
-I am passionate about building intelligent systems that combine AI, data science, and software engineering to solve real-world problems.
+Passionate about developing intelligent applications using Machine Learning, Generative AI, and Agentic AI. I enjoy working across the AI development lifecycle, from data processing and model development to building functional, user-focused applications.
 
-I enjoy experimenting with emerging technologies, developing practical applications, and transforming innovative ideas into working products.
+My goal is to engineer innovative AI solutions that bridge the gap between emerging technologies and real-world challenges.
 
-- 🎓 B.Tech – Artificial Intelligence and Data Science
-- 🤖 Exploring Generative AI, Agentic AI and Machine Learning
-- 🧠 Interested in LLMs, NLP and Computer Vision
-- 💻 Building AI-powered and full-stack applications
-- 🚀 Learning, experimenting and creating every day
+**Core Interests:** Artificial Intelligence | Generative AI | Agentic AI | Machine Learning | Full-Stack Development | Data Science
 
 ---
 
