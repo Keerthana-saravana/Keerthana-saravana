@@ -1,9 +1,8 @@
 <!-- ================= PROFILE HEADER ================= -->
 
-
-<h1 align="center">
-  <font color="#FBBF24">Keerthana</font> <font color="#E2E8F0">Saravanan</font>
-</h1>
+<p align="center">
+  <img src="./gold-name.svg" alt="Keerthana Saravanan" width="75%" />
+</p>
 
 <h3 align="center">AI & DATA SCIENCE STUDENT | AI DEVELOPER | SOFTWARE ENGINEER</h3>
 
