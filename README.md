@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="https://gradient-svg-generator.vercel.app/api/svg?text=Keerthana%20Saravanan&gradientType=shimmerText&color0=38BDF8&color1=A78BFA&color2=F472B6&color3=34D399&height=85"
+    src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 110'%3E%3Cdefs%3E%3ClinearGradient id='goldSilver' x1='0%25' y1='0%25' x2='100%25' y2='0%25'%3E%3Cstop offset='0%25' stop-color='%23F59E0B'/%3E%3Cstop offset='25%25' stop-color='%23FEF08A'/%3E%3Cstop offset='50%25' stop-color='%23F8FAFC'/%3E%3Cstop offset='75%25' stop-color='%23CBD5E1'/%3E%3Cstop offset='100%25' stop-color='%23FBBF24'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ctext x='50%25' y='72' dominant-baseline='middle' text-anchor='middle' fill='url(%23goldSilver)' font-family='system-ui, -apple-system, Segoe UI, Roboto, sans-serif' font-size='64' font-weight='800' letter-spacing='1'%3EKeerthana Saravanan%3C/text%3E%3C/svg%3E"
     alt="Keerthana Saravanan"
     width="75%"
   />
