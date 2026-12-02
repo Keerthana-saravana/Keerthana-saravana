@@ -1,9 +1,18 @@
 <!-- ================= PROFILE HEADER ================= -->
 
 <p align="center">
-  <img src="./gold-name.svg" alt="Keerthana Saravanan" width="75%" />
-</p>
 
+<img
+
+src="https://gradient-svg-generator.vercel.app/api/svg?text=Keerthana%20Saravanan&gradientType=shimmerText&color0=38BDF8&color1=A78BFA&height=85"
+
+alt="Keerthana Saravanan"
+
+width="75%"
+
+/>
+
+</p>
 <h3 align="center">AI & DATA SCIENCE STUDENT | AI DEVELOPER | SOFTWARE ENGINEER</h3>
 
 <p align="center">
