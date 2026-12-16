@@ -3,11 +3,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:7C3AED&height=190&section=header&text=Keerthana%20Saravanan&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20Software%20Engineering&descAlignY=60&descSize=16" width="100%" alt="Profile Banner"/>
+<img src="./keerthana-nameplate.png" width="100%" alt="Keerthana Saravanan | AI and Automation Engineer"/>
 
-<h3>AI & DATA SCIENCE STUDENT | AI DEVELOPER | SOFTWARE ENGINEERING ENTHUSIAST</h3>
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Building+Practical+AI-Powered+Applications;Developing+Generative+%26+Agentic+AI+Solutions;Transforming+Data+into+Actionable+Insights;Engineering+Intelligent+End-to-End+Systems" alt="Typing SVG"/>
+<h3>AI & DATA SCIENCE STUDENT | AI & AUTOMATION ENGINEERING | SOFTWARE DEVELOPER</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Building+Practical+AI-Powered+Applications;Developing+Generative+%26+Agentic+AI+Solutions;Automating+Tasks+with+Intelligent+Workflows;Engineering+Intelligent+End-to-End+Systems" alt="Typing SVG"/>
 
 <p>
 <a href="https://github.com/keerthana-saravana">
@@ -18,7 +20,7 @@
 </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=keerthana-saravana&label=PROFILE%20VIEWS&color=2563EB&style=flat" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=keerthana-saravana&label=PROFILE%20VIEWS&color=38BDF8&style=flat" alt="Profile Views"/>
 
 </div>
 
@@ -248,7 +250,7 @@ An AI-enabled business dashboard concept designed to help small businesses such 
 - Exploring advanced LLM and Agentic AI architectures.
 - Strengthening Machine Learning and Data Science expertise.
 - Building scalable backend and full-stack applications.
-- Exploring intelligent automation and AI engineering.
+- Developing intelligent automation solutions and AI-powered workflows.
 - Contributing to innovative projects and collaborative development.
 
 ---
@@ -262,24 +264,24 @@ An AI-enabled business dashboard concept designed to help small businesses such 
 ### GitHub Statistics
 
 <a href="https://github.com/keerthana-saravana">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=keerthana-saravana&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Statistics"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=keerthana-saravana&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=2DD4BF&text_color=C9D1D9" alt="GitHub Statistics"/>
 </a>
 
 <a href="https://github.com/keerthana-saravana">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keerthana-saravana&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keerthana-saravana&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top Languages"/>
 </a>
 
 <br/><br/>
 
 ### Contribution Streak
 
-<img width="70%" src="https://streak-stats.demolab.com?user=keerthana-saravana&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=F78166&currStreakLabel=58A6FF" alt="GitHub Contribution Streak"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=keerthana-saravana&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
 ### Contribution Activity Graph
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=keerthana-saravana&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=F78166&area=true&hide_border=true" alt="GitHub Contribution Activity Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=keerthana-saravana&bg_color=0D1117&color=38BDF8&line=2DD4BF&point=A78BFA&area=true&hide_border=true" alt="GitHub Contribution Activity Graph"/>
 
 </div>
 
@@ -289,7 +291,7 @@ An AI-enabled business dashboard concept designed to help small businesses such 
 
 I'm always excited to connect with developers, AI enthusiasts, and technology communities.
 
-I'm open to learning opportunities, collaborative projects, internships, and conversations around Artificial Intelligence, Data Science, and Software Engineering.
+I'm open to learning opportunities, collaborative projects, internships, and conversations around Artificial Intelligence, Data Science, Intelligent Automation, and Software Engineering.
 
 <div align="center">
 
