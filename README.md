@@ -1,24 +1,32 @@
 
-<!-- ================= PROFILE HEADER ================= -->
+<!-- ====================================================== -->
+<!--                    PROFILE HEADER                      -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-<img src="./keerthana-nameplate.png" width="100%" alt="Keerthana Saravanan | AI and Automation Engineer"/>
+<img src="./keerthana-nameplate.png" width="100%" alt="Keerthana Saravanan | AI Engineer"/>
 
 <br/>
 
-<h3>AI & DATA SCIENCE STUDENT | AI & AUTOMATION ENGINEERING | SOFTWARE DEVELOPER</h3>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Building+Practical+AI-Powered+Applications;Developing+Generative+%26+Agentic+AI+Solutions;Automating+Tasks+with+Intelligent+Workflows;Engineering+Intelligent+End-to-End+Systems" alt="Typing SVG"/>
+<h3>AI ENGINEER | INTELLIGENT AUTOMATION | SOFTWARE DEVELOPMENT</h3>
 
 <p>
+Building intelligent applications that solve real-world problems.
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Engineering+AI-Powered+Applications;Building+Generative+%26+Agentic+AI+Solutions;Developing+Intelligent+Automation+Workflows;Transforming+Ideas+Into+Practical+Solutions" alt="Typing SVG"/>
+
+<br/>
+
 <a href="https://github.com/keerthana-saravana">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/keerthana-saravanan-073a34314">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-</p>
+
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=keerthana-saravana&label=PROFILE%20VIEWS&color=38BDF8&style=flat" alt="Profile Views"/>
 
@@ -26,63 +34,67 @@
 
 ---
 
+<!-- ====================================================== -->
+<!--                      ABOUT ME                          -->
+<!-- ====================================================== -->
+
 ## 👩‍💻 About Me
 
-I'm **Keerthana Saravanan**, an Artificial Intelligence and Data Science undergraduate at **KGiSL Institute of Technology, Coimbatore**.
+I'm **Keerthana Saravanan**, an Artificial Intelligence and Data Science undergraduate at **KGiSL Institute of Technology, Coimbatore**, passionate about engineering intelligent solutions.
 
-I'm passionate about building intelligent applications and solving real-world problems through Artificial Intelligence, Generative AI, Agentic AI, Machine Learning, and Data Science.
+My technical interests lie at the intersection of **Artificial Intelligence, Generative AI, Agentic AI, Machine Learning, and Software Engineering**.
 
-I enjoy working across the complete development lifecycle — from data processing and model development to AI integration, backend engineering, and building user-focused applications.
+I enjoy transforming ideas into practical applications by combining AI capabilities, backend development, data processing, and automation.
 
-My goal is to engineer innovative AI-powered solutions that bridge the gap between emerging technologies and practical applications.
+### What I Focus On
 
-**Currently Exploring:** AI Engineering | Generative AI | Agentic AI | Intelligent Automation | Data Analytics | Full-Stack Development
+- Building AI-powered applications that address real-world challenges.
+- Developing LLM-based solutions using RAG and intelligent workflows.
+- Exploring Agentic AI systems and task automation.
+- Applying Machine Learning to data-driven problems.
+- Developing scalable backend services and full-stack applications.
+
+**Career Focus:** AI Engineering | AI & Intelligent Automation | Generative AI | Software Development
 
 ---
 
-## 🎯 Areas of Interest
-
-My interests focus on designing, developing, and deploying intelligent systems that combine AI capabilities with practical software engineering.
+## 🎯 Areas of Expertise
 
 ### 🤖 Artificial Intelligence & Machine Learning
-- Machine Learning Algorithms and Predictive Modelling
-- Classification, Regression and Model Evaluation
-- Feature Engineering and Model Optimization
-- Intelligent Decision-Making Systems
+- Machine Learning Algorithms
+- Classification and Regression
+- Model Training and Evaluation
+- Feature Engineering
+- Predictive Analytics
 
 ### 🧠 Generative AI & LLM Engineering
 - Large Language Models (LLMs)
-- Prompt Engineering and Context Engineering
+- Prompt Engineering
 - Retrieval-Augmented Generation (RAG)
-- Vector Embeddings and Semantic Search
-- LLM-Powered Application Development
+- Vector Embeddings
+- Semantic Search
+- LLM-Powered Applications
 
 ### ⚡ Agentic AI & Intelligent Automation
-- Autonomous AI Agents
+- AI Agents and Tool Calling
 - Multi-Step AI Workflows
-- Tool Calling and Function Integration
-- AI-Based Process Automation
-- Intelligent Workflow Orchestration
-
-### 💬 Natural Language Processing
-- Text Processing and Information Extraction
-- Text Classification
-- Semantic Understanding
-- NLP-Powered Applications
+- Function Integration
+- Intelligent Task Automation
+- Workflow Orchestration
 
 ### 📊 Data Science & Analytics
 - Exploratory Data Analysis (EDA)
 - Data Cleaning and Preprocessing
 - Statistical Analysis
-- Data Visualization and Storytelling
-- Business Intelligence and Power BI
-- Data-Driven Decision Making
+- Data Visualization
+- Power BI and Business Intelligence
 
-### 🗄️ Data Engineering & Database Systems
-- Data Processing Pipelines
-- SQL and Relational Databases
+### 💻 Software & Application Engineering
+- Full-Stack Application Development
+- REST API Development
+- Backend Engineering
 - Database Design and Integration
-- Data Transformation and Management
+- Cloud-Based Application Deployment
 
 ### 🛡️ AI-Powered Cybersecurity
 - Intelligent Threat Detection
@@ -90,61 +102,65 @@ My interests focus on designing, developing, and deploying intelligent systems t
 - Explainable AI
 - Cybersecurity Intelligence Systems
 
-### 💻 Software & Application Engineering
-- Full-Stack Web Development
-- REST API Development and Integration
-- Backend Engineering
-- Database-Driven Applications
-- Cloud-Based Application Deployment
-
 ---
+
+<!-- ====================================================== -->
+<!--                    TECHNOLOGY STACK                    -->
+<!-- ====================================================== -->
 
 ## 🛠️ Technology Stack
 
+<div align="center">
+
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts&theme=dark"/>
-</p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts&theme=dark" alt="Programming Languages"/>
+
+<br/><br/>
 
 ### AI, Machine Learning & Data Science
 
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,numpy,pandas&theme=dark"/>
-</p>
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,numpy,pandas&theme=dark" alt="AI and Data Science"/>
 
-<p>
+<br/><br/>
+
 <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/Agentic_AI-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/RAG-0E7490?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/NLP-0891B2?style=for-the-badge"/>
-</p>
+
+<br/><br/>
 
 ### Frontend & Backend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,flutter&theme=dark"/>
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,flutter,fastapi&theme=dark" alt="Development Technologies"/>
+
+<br/><br/>
 
 ### Databases & Cloud Platforms
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,firebase&theme=dark"/>
-</p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,firebase&theme=dark" alt="Databases and Cloud"/>
+
+<br/><br/>
 
 ### Tools & Development Environment
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,vercel&theme=dark"/>
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,vercel&theme=dark" alt="Developer Tools"/>
 
-<p>
+<br/><br/>
+
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge"/>
-</p>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+
+</div>
 
 ---
+
+<!-- ====================================================== -->
+<!--                  PROFESSIONAL EXPERIENCE               -->
+<!-- ====================================================== -->
 
 ## 💼 Professional Experience
 
@@ -155,7 +171,7 @@ My interests focus on designing, developing, and deploying intelligent systems t
 
 **Project: HS Assist AI**
 
-An AI-powered healthcare data quality and intelligence solution designed to identify data issues and generate actionable insights.
+An AI-powered healthcare data quality and intelligence application designed to identify data issues, analyze records, and generate actionable insights.
 
 **Key Contributions**
 - Explored LLM integration and Retrieval-Augmented Generation (RAG).
@@ -163,9 +179,7 @@ An AI-powered healthcare data quality and intelligence solution designed to iden
 - Worked on identifying problematic records and presenting insights.
 - Explored visual analytics and automated reporting workflows.
 
-**Technology Stack**
-
-`Python` `Agentic AI` `LLMs` `RAG` `React` `Supabase`
+**Technologies:** `Python` `Agentic AI` `LLMs` `RAG` `React` `Supabase`
 
 ### 💻 AI & Data Science Intern
 **Rinex Technology**
@@ -179,14 +193,16 @@ A business data analytics application focused on dataset processing, backend ser
 **Key Contributions**
 - Contributed to business dataset processing workflows.
 - Worked with backend APIs and application integration.
-- Worked on database connectivity.
+- Implemented database connectivity.
 - Gained practical experience in full-stack application development.
 
-**Technology Stack**
-
-`Python` `Node.js` `Express.js` `PostgreSQL` `React`
+**Technologies:** `Python` `Node.js` `Express.js` `PostgreSQL` `React`
 
 ---
+
+<!-- ====================================================== -->
+<!--                    FEATURED PROJECTS                   -->
+<!-- ====================================================== -->
 
 ## 🚀 Featured Projects
 
@@ -195,7 +211,6 @@ A business data analytics application focused on dataset processing, backend ser
 
 An intelligent cybersecurity platform designed to support malware analysis, threat detection, and security investigations.
 
-**Key Highlights**
 - Machine-learning-based threat classification.
 - Explainable AI using SHAP.
 - Malware analysis and threat intelligence.
@@ -208,7 +223,6 @@ An intelligent cybersecurity platform designed to support malware analysis, thre
 
 An AI-powered healthcare data solution designed to identify data quality issues, locate problematic records, and generate useful insights.
 
-**Key Highlights**
 - Automated data quality validation.
 - Identification of problematic records.
 - AI-assisted data analysis and explanations.
@@ -221,7 +235,6 @@ An AI-powered healthcare data solution designed to identify data quality issues,
 
 A data-driven application focused on business dataset processing, backend integration, and analytical workflows.
 
-**Key Highlights**
 - Business dataset processing.
 - Backend API development.
 - Database integration.
@@ -234,8 +247,7 @@ A data-driven application focused on business dataset processing, backend integr
 
 An AI-enabled business dashboard concept designed to help small businesses such as boutiques, bakeries, and salons monitor operations and make informed decisions.
 
-**Key Highlights**
-- Small business dashboard.
+- Small business intelligence dashboard.
 - Business operation monitoring.
 - AI-enabled insights.
 - Workflow-oriented application design.
@@ -244,18 +256,25 @@ An AI-enabled business dashboard concept designed to help small businesses such 
 
 ---
 
-## 🌟 What I'm Working Towards
+<!-- ====================================================== -->
+<!--                  CURRENT FOCUS                         -->
+<!-- ====================================================== -->
 
-- Developing intelligent AI-powered applications.
-- Exploring advanced LLM and Agentic AI architectures.
-- Strengthening Machine Learning and Data Science expertise.
-- Building scalable backend and full-stack applications.
-- Developing intelligent automation solutions and AI-powered workflows.
-- Contributing to innovative projects and collaborative development.
+## 📚 Current Focus & Continuous Learning
+
+- Strengthening Machine Learning and AI Engineering fundamentals.
+- Exploring advanced LLM architectures and RAG applications.
+- Building practical Agentic AI applications.
+- Developing intelligent automation workflows.
+- Improving backend engineering and API development.
+- Practicing Data Structures and Algorithms.
+- Exploring scalable and production-oriented AI applications.
 
 ---
 
-<!-- ================= GITHUB ANALYTICS ================= -->
+<!-- ====================================================== -->
+<!--                   GITHUB ANALYTICS                     -->
+<!-- ====================================================== -->
 
 ## 📈 GitHub Analytics
 
@@ -287,11 +306,19 @@ An AI-enabled business dashboard concept designed to help small businesses such 
 
 ---
 
+<!-- ====================================================== -->
+<!--                       CONNECT                          -->
+<!-- ====================================================== -->
+
 ## 🤝 Let's Connect
 
-I'm always excited to connect with developers, AI enthusiasts, and technology communities.
+I'm always interested in connecting with developers, AI enthusiasts, and technology professionals.
 
-I'm open to learning opportunities, collaborative projects, internships, and conversations around Artificial Intelligence, Data Science, Intelligent Automation, and Software Engineering.
+Open to:
+- AI and Software Engineering opportunities.
+- Collaborative technical projects.
+- Learning and knowledge-sharing opportunities.
+- Innovative ideas in Generative AI and Intelligent Automation.
 
 <div align="center">
 
@@ -305,12 +332,14 @@ I'm open to learning opportunities, collaborative projects, internships, and con
 
 <br/><br/>
 
-**Creating with curiosity. Engineering with purpose. Building for impact.**
+**Building Intelligent Solutions. Automating Possibilities. Engineering Impact.**
 
 </div>
 
 ---
 
 <div align="center">
+
 <sub>Designed and maintained by Keerthana Saravanan | 2026</sub>
+
 </div>
