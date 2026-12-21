@@ -1,15 +1,12 @@
-
-<!-- ====================================================== -->
-<!--                    PROFILE HEADER                      -->
-<!-- ====================================================== -->
+# 👩‍💻 Keerthana Saravanan | AI and Automation Engineer
 
 <div align="center">
 
-<img src="./keerthana-nameplate.png" width="100%" alt="Keerthana Saravanan | AI Engineer"/>
+<img src="./keerthana-nameplate.png" width="100%" alt="Keerthana Saravanan | AI and Automation Engineer"/>
 
 <br/>
 
-<h3>AI ENGINEER | INTELLIGENT AUTOMATION | SOFTWARE DEVELOPMENT</h3>
+<h3>AI AND AUTOMATION ENGINEER | GENERATIVE AI | AGENTIC AI</h3>
 
 <p>
 Building intelligent applications that solve real-world problems.
@@ -33,10 +30,6 @@ Building intelligent applications that solve real-world problems.
 </div>
 
 ---
-
-<!-- ====================================================== -->
-<!--                      ABOUT ME                          -->
-<!-- ====================================================== -->
 
 ## 👩‍💻 About Me
 
@@ -104,10 +97,6 @@ I enjoy transforming ideas into practical applications by combining AI capabilit
 
 ---
 
-<!-- ====================================================== -->
-<!--                    TECHNOLOGY STACK                    -->
-<!-- ====================================================== -->
-
 ## 🛠️ Technology Stack
 
 <div align="center">
@@ -158,10 +147,6 @@ I enjoy transforming ideas into practical applications by combining AI capabilit
 
 ---
 
-<!-- ====================================================== -->
-<!--                  PROFESSIONAL EXPERIENCE               -->
-<!-- ====================================================== -->
-
 ## 💼 Professional Experience
 
 ### 🤖 Generative AI Intern
@@ -200,53 +185,57 @@ A business data analytics application focused on dataset processing, backend ser
 
 ---
 
-<!-- ====================================================== -->
-<!--                    FEATURED PROJECTS                   -->
-<!-- ====================================================== -->
-
 ## 🚀 Featured Projects
 
-### 🛡️ CaseFile AI
+### 🎙️ 1. Jarvis AI
+**Local AI-Powered Voice Assistant & Intelligent Automation**
+
+A lightweight, locally running voice assistant designed to automate everyday desktop activities through natural voice commands.
+
+**Key Features**
+- Wake-word-based voice activation using "Hey Jarvis".
+- Background voice assistant designed to run after Windows login.
+- Voice-controlled application launching.
+- Browser automation for accessing websites and services.
+- Context-aware command execution and multi-step automation.
+- Local speech recognition for voice command processing.
+
+**Tech Stack:** `Python` `Voice Recognition` `openWakeWord` `Vosk` `Windows Automation`
+
+### 🛡️ 2. CaseFile AI
 **AI-Powered Cybersecurity Intelligence Platform**
 
 An intelligent cybersecurity platform designed to support malware analysis, threat detection, and security investigations.
 
+**Key Features**
 - Machine-learning-based threat classification.
 - Explainable AI using SHAP.
 - Malware analysis and threat intelligence.
 - MITRE ATT&CK technique mapping.
+- Threat investigation and case management.
 
 **Tech Stack:** `Python` `FastAPI` `XGBoost` `SHAP` `React` `Supabase`
 
-### 🏥 HS Assist AI
+### 🏥 3. HS Assist AI
 **Healthcare Data Quality & Intelligence**
 
 An AI-powered healthcare data solution designed to identify data quality issues, locate problematic records, and generate useful insights.
 
+**Key Features**
 - Automated data quality validation.
 - Identification of problematic records.
 - AI-assisted data analysis and explanations.
 - Automated reporting workflows.
+- Interactive data visualization.
 
-**Tech Stack:** `Python` `LLMs` `RAG` `React` `Supabase`
+**Tech Stack:** `Python` `LLMs` `RAG` `React` `Supabase` `n8n`
 
-### 📊 InsightFlow AI
-**Business Data Analytics Platform**
-
-A data-driven application focused on business dataset processing, backend integration, and analytical workflows.
-
-- Business dataset processing.
-- Backend API development.
-- Database integration.
-- Analytical workflow implementation.
-
-**Tech Stack:** `Node.js` `Express.js` `PostgreSQL` `React`
-
-### 🚀 Avenza AI
+### 🚀 4. Avenza AI
 **AI-Enabled Small Business Intelligence**
 
 An AI-enabled business dashboard concept designed to help small businesses such as boutiques, bakeries, and salons monitor operations and make informed decisions.
 
+**Key Features**
 - Small business intelligence dashboard.
 - Business operation monitoring.
 - AI-enabled insights.
@@ -255,10 +244,6 @@ An AI-enabled business dashboard concept designed to help small businesses such 
 **Tech Stack:** `Python` `Generative AI` `React` `Firebase`
 
 ---
-
-<!-- ====================================================== -->
-<!--                  CURRENT FOCUS                         -->
-<!-- ====================================================== -->
 
 ## 📚 Current Focus & Continuous Learning
 
@@ -271,10 +256,6 @@ An AI-enabled business dashboard concept designed to help small businesses such 
 - Exploring scalable and production-oriented AI applications.
 
 ---
-
-<!-- ====================================================== -->
-<!--                   GITHUB ANALYTICS                     -->
-<!-- ====================================================== -->
 
 ## 📈 GitHub Analytics
 
@@ -306,15 +287,11 @@ An AI-enabled business dashboard concept designed to help small businesses such 
 
 ---
 
-<!-- ====================================================== -->
-<!--                       CONNECT                          -->
-<!-- ====================================================== -->
-
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, AI enthusiasts, and technology professionals.
 
-Open to:
+**Open to:**
 - AI and Software Engineering opportunities.
 - Collaborative technical projects.
 - Learning and knowledge-sharing opportunities.
