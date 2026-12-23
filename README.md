@@ -33,67 +33,31 @@ Building intelligent applications that solve real-world problems.
 
 ## 👩‍💻 About Me
 
-I'm **Keerthana Saravanan**, an Artificial Intelligence and Data Science undergraduate at **KGiSL Institute of Technology, Coimbatore**, passionate about engineering intelligent solutions.
+I'm **Keerthana Saravanan**, an Artificial Intelligence and Data Science undergraduate at **KGiSL Institute of Technology, Coimbatore**, passionate about building intelligent applications and automation solutions.
 
-My technical interests lie at the intersection of **Artificial Intelligence, Generative AI, Agentic AI, Machine Learning, and Software Engineering**.
+My primary interests include **Generative AI, Agentic AI, AI Engineering, and Intelligent Automation**.
 
-I enjoy transforming ideas into practical applications by combining AI capabilities, backend development, data processing, and automation.
+I enjoy building AI-powered applications, developing intelligent agents, and creating automated workflows that simplify real-world tasks.
 
-### What I Focus On
-
-- Building AI-powered applications that address real-world challenges.
-- Developing LLM-based solutions using RAG and intelligent workflows.
-- Exploring Agentic AI systems and task automation.
-- Applying Machine Learning to data-driven problems.
-- Developing scalable backend services and full-stack applications.
-
-**Career Focus:** AI Engineering | AI & Intelligent Automation | Generative AI | Software Development
+**Career Goal:** Aspiring AI and Automation Engineer | Generative AI | Agentic AI | Intelligent Workflows
 
 ---
 
 ## 🎯 Areas of Expertise
 
-### 🤖 Artificial Intelligence & Machine Learning
-- Machine Learning Algorithms
-- Classification and Regression
-- Model Training and Evaluation
-- Feature Engineering
-- Predictive Analytics
+### 🤖 Generative & Agentic AI
+- LLMs, Prompt Engineering & RAG
+- AI Agents & Tool Calling
+- Intelligent Workflow Automation
 
-### 🧠 Generative AI & LLM Engineering
-- Large Language Models (LLMs)
-- Prompt Engineering
-- Retrieval-Augmented Generation (RAG)
-- Vector Embeddings
-- Semantic Search
-- LLM-Powered Applications
+### 🧠 Machine Learning & Data Science
+- ML Model Development & Evaluation
+- Data Analysis & Predictive Analytics
 
-### ⚡ Agentic AI & Intelligent Automation
-- AI Agents and Tool Calling
-- Multi-Step AI Workflows
-- Function Integration
-- Intelligent Task Automation
-- Workflow Orchestration
-
-### 📊 Data Science & Analytics
-- Exploratory Data Analysis (EDA)
-- Data Cleaning and Preprocessing
-- Statistical Analysis
-- Data Visualization
-- Power BI and Business Intelligence
-
-### 💻 Software & Application Engineering
-- Full-Stack Application Development
-- REST API Development
-- Backend Engineering
-- Database Design and Integration
-- Cloud-Based Application Deployment
-
-### 🛡️ AI-Powered Cybersecurity
-- Intelligent Threat Detection
-- Malware Analysis
-- Explainable AI
-- Cybersecurity Intelligence Systems
+### ⚡ AI & Software Engineering
+- AI-Powered Application Development
+- Backend Development & REST APIs
+- Database Integration & Automation
 
 ---
 
@@ -247,13 +211,12 @@ An AI-enabled business dashboard concept designed to help small businesses such 
 
 ## 📚 Current Focus & Continuous Learning
 
-- Strengthening Machine Learning and AI Engineering fundamentals.
-- Exploring advanced LLM architectures and RAG applications.
-- Building practical Agentic AI applications.
-- Developing intelligent automation workflows.
-- Improving backend engineering and API development.
-- Practicing Data Structures and Algorithms.
-- Exploring scalable and production-oriented AI applications.
+- Strengthening Generative AI and LLM Engineering.
+- Building Agentic AI systems and intelligent agents.
+- Developing end-to-end AI automation workflows.
+- Exploring AI integrations, APIs, and backend engineering.
+- Building practical AI-powered applications.
+- Improving problem-solving and DSA skills.
 
 ---
 
@@ -292,10 +255,10 @@ An AI-enabled business dashboard concept designed to help small businesses such 
 I'm always interested in connecting with developers, AI enthusiasts, and technology professionals.
 
 **Open to:**
-- AI and Software Engineering opportunities.
+- AI Engineering and Automation opportunities.
+- Generative AI and Agentic AI projects.
 - Collaborative technical projects.
-- Learning and knowledge-sharing opportunities.
-- Innovative ideas in Generative AI and Intelligent Automation.
+- Internship and career opportunities.
 
 <div align="center">
 
