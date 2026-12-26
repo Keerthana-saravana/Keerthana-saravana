@@ -1,4 +1,224 @@
 
+# 👩‍💻 Keerthana Saravanan | AI and Automation Engineer
+
+<div align="center">
+
+<img src="./keerthana-nameplate.png" width="100%" alt="Keerthana Saravanan | AI and Automation Engineer"/>
+
+<br/>
+
+<h3>AI AND AUTOMATION ENGINEER | GENERATIVE AI | AGENTIC AI</h3>
+
+<p>Building intelligent applications that solve real-world problems.</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Engineering+AI-Powered+Applications;Building+Generative+%26+Agentic+AI+Solutions;Developing+Intelligent+Automation+Workflows;Transforming+Ideas+Into+Practical+Solutions" alt="Typing SVG"/>
+
+<br/>
+
+<a href="https://github.com/keerthana-saravana">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/keerthana-saravanan-073a34314">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=keerthana-saravana&label=PROFILE%20VIEWS&color=38BDF8&style=flat" alt="Profile Views"/>
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+I'm **Keerthana Saravanan**, an Artificial Intelligence and Data Science undergraduate at **KGiSL Institute of Technology, Coimbatore**, passionate about building intelligent applications and automation solutions.
+
+My primary interests include **Generative AI, Agentic AI, AI Engineering, and Intelligent Automation**.
+
+I enjoy building AI-powered applications, developing intelligent agents, and creating automated workflows that simplify real-world tasks.
+
+**Career Goal:** Aspiring AI and Automation Engineer | Generative AI | Agentic AI | Intelligent Workflows
+
+---
+
+## 🎯 Areas of Expertise
+
+### 🤖 Generative & Agentic AI
+- LLMs, Prompt Engineering & RAG
+- AI Agents & Tool Calling
+- Intelligent Workflow Automation
+
+### 🧠 Machine Learning & Data Science
+- ML Model Development & Evaluation
+- Data Analysis & Predictive Analytics
+
+### ⚡ AI & Software Engineering
+- AI-Powered Application Development
+- Backend Development & REST APIs
+- Database Integration & Automation
+
+---
+
+## 🛠️ Technology Stack
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts&theme=dark" alt="Programming Languages"/>
+
+<br/><br/>
+
+### AI, Machine Learning & Data Science
+
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,numpy,pandas&theme=dark" alt="AI and Data Science"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Agentic_AI-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-0E7490?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NLP-0891B2?style=for-the-badge"/>
+
+<br/><br/>
+
+### Frontend & Backend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,flutter,fastapi&theme=dark" alt="Development Technologies"/>
+
+<br/><br/>
+
+### Databases & Cloud Platforms
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,firebase&theme=dark" alt="Databases and Cloud"/>
+
+<br/><br/>
+
+### Tools & Development Environment
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,vercel&theme=dark" alt="Developer Tools"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+
+</div>
+
+---
+
+## 💼 Professional Experience
+
+### 🤖 Generative AI Intern
+**Connected Value Health Solutions**
+
+📅 May 2026 – June 2026
+
+**Project: HS Assist AI**
+
+An AI-powered healthcare data quality and intelligence application designed to identify data issues, analyze records, and generate actionable insights.
+
+**Key Contributions**
+- Explored LLM integration and Retrieval-Augmented Generation (RAG).
+- Contributed to healthcare dataset validation and data quality analysis.
+- Worked on identifying problematic records and presenting insights.
+- Explored visual analytics and automated reporting workflows.
+
+**Technologies:** `Python` `Agentic AI` `LLMs` `RAG` `React` `Supabase`
+
+### 💻 AI & Data Science Intern
+**Rinex Technology**
+
+📅 January 2026 – March 2026
+
+**Project: InsightFlow AI**
+
+A business data analytics application focused on dataset processing, backend services, and database integration.
+
+**Key Contributions**
+- Contributed to business dataset processing workflows.
+- Worked with backend APIs and application integration.
+- Implemented database connectivity.
+- Gained practical experience in full-stack application development.
+
+**Technologies:** `Python` `Node.js` `Express.js` `PostgreSQL` `React`
+
+---
+
+## 🚀 Featured Projects
+
+### 🎙️ 1. Jarvis AI
+**Local AI-Powered Voice Assistant & Intelligent Automation**
+
+A lightweight, locally running voice assistant designed to automate everyday desktop activities through natural voice commands.
+
+**Key Features**
+- Wake-word-based voice activation using "Hey Jarvis".
+- Background voice assistant designed to run after Windows login.
+- Voice-controlled application launching.
+- Browser automation for accessing websites and services.
+- Context-aware command execution and multi-step automation.
+- Local speech recognition for voice command processing.
+
+**Tech Stack:** `Python` `Voice Recognition` `openWakeWord` `Vosk` `Windows Automation`
+
+### 🛡️ 2. CaseFile AI
+**AI-Powered Cybersecurity Intelligence Platform**
+
+An intelligent cybersecurity platform designed to support malware analysis, threat detection, and security investigations.
+
+**Key Features**
+- Machine-learning-based threat classification.
+- Explainable AI using SHAP.
+- Malware analysis and threat intelligence.
+- MITRE ATT&CK technique mapping.
+- Threat investigation and case management.
+
+**Tech Stack:** `Python` `FastAPI` `XGBoost` `SHAP` `React` `Supabase`
+
+### 🏥 3. HS Assist AI
+**Healthcare Data Quality & Intelligence**
+
+An AI-powered healthcare data solution designed to identify data quality issues, locate problematic records, and generate useful insights.
+
+**Key Features**
+- Automated data quality validation.
+- Identification of problematic records.
+- AI-assisted data analysis and explanations.
+- Automated reporting workflows.
+- Interactive data visualization.
+
+**Tech Stack:** `Python` `LLMs` `RAG` `React` `Supabase` `n8n`
+
+### 🚀 4. Avenza AI
+**AI-Enabled Small Business Intelligence**
+
+An AI-enabled business dashboard concept designed to help small businesses such as boutiques, bakeries, and salons monitor operations and make informed decisions.
+
+**Key Features**
+- Small business intelligence dashboard.
+- Business operation monitoring.
+- AI-enabled insights.
+- Workflow-oriented application design.
+
+**Tech Stack:** `Python` `Generative AI` `React` `Firebase`
+
+---
+
+## 📚 Current Focus & Continuous Learning
+
+- Strengthening Generative AI and LLM Engineering.
+- Building Agentic AI systems and intelligent agents.
+- Developing end-to-end AI automation workflows.
+- Exploring AI integrations, APIs, and backend engineering.
+- Building practical AI-powered applications.
+- Improving problem-solving and DSA skills.
+
+---
+
 ## 📈 GitHub Analytics
 
 <div align="center">
@@ -6,10 +226,10 @@
 ### GitHub Statistics
 
 <a href="https://github.com/keerthana-saravana">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=keerthana-saravana&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=2DD4BF&text_color=C9D1D9" alt="GitHub Statistics"/>
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=keerthana-saravana&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=2DD4BF&text_color=C9D1D9" alt="GitHub Statistics"/>
 </a>
 <a href="https://github.com/keerthana-saravana">
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=keerthana-saravana&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top Languages"/>
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=keerthana-saravana&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top Languages"/>
 </a>
 
 <br/><br/>
@@ -22,6 +242,42 @@
 
 ### Contribution Activity Graph
 
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=keerthana-saravana&bg_color=0D1117&color=38BDF8&line=2DD4BF&point=A78BFA&area=true&hide_border=true" alt="GitHub Contribution Activity Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=keerthana-saravana&bg_color=0D1117&color=38BDF8&line=2DD4BF&point=A78BFA&area=true&hide_border=true" alt="GitHub Contribution Activity Graph"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, AI enthusiasts, and technology professionals.
+
+**Open to:**
+- AI Engineering and Automation opportunities.
+- Generative AI and Agentic AI projects.
+- Collaborative technical projects.
+- Internship and career opportunities.
+
+<div align="center">
+
+<a href="https://github.com/keerthana-saravana">
+<img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/keerthana-saravanan-073a34314">
+<img src="https://img.shields.io/badge/LETS_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Building Intelligent Solutions. Automating Possibilities. Engineering Impact.**
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>Designed and maintained by Keerthana Saravanan | 2026</sub>
 
 </div>
